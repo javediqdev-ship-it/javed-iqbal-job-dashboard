@@ -4,7 +4,7 @@
 - First name: Javed — Last name: Iqbal — Email: javediqdev@gmail.com
 - Phone: +1 512-325-6111 — City: Bedford — State: TX
 - Position: WordPress / PHP Web Developer
-- LinkedIn profile: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn profile: https://www.linkedin.com/in/javed-iqbal-dev07/
 - Resume: Javed_Iqbal_CV_47.pdf
 
 ## Tell us about yourself

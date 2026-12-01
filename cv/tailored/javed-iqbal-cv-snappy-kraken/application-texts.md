@@ -9,7 +9,7 @@ Form: https://ats.rippling.com/en-GB/snappy-kraken-careers/jobs/505e01a7-11e1-46
 - Phone: +1 512-325-6111 (country code +1 / United States)
 - Location: Bedford, TX, USA
 - Pronouns (optional): He/Him
-- LinkedIn Link (optional): https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn Link (optional): https://www.linkedin.com/in/javed-iqbal-dev07/
 - Website link (optional): https://javed-iqbal-portfolio.vercel.app/
 - "Are you currently residing in and legally able to work in Canada or the United States?": Yes
 - Desired Pay: USD 41,600 per year

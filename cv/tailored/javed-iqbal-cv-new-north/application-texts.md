@@ -7,7 +7,7 @@ Form: on-page form at https://hiring.newnorth.com/job/senior-wordpress-developer
 - Email: javediqdev@gmail.com
 - Phone: +1 512-325-6111
 - Resume/CV: Javed_Iqbal_CV_9.pdf
-- LinkedIn Profile: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn Profile: https://www.linkedin.com/in/javed-iqbal-dev07/
 - Portfolio/Website (optional): https://javed-iqbal-portfolio.vercel.app/
 - Salary Expectations (optional): 41600, Yearly (USD)
 

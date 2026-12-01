@@ -10,7 +10,7 @@
 - Application form: BambooHR — https://doitrightplumbers.bamboohr.com/careers/60?source=BuiltInNationwide
 - HireFlix video application: https://apply.doitrightplumbers.com/public-application/69f4fa6b1d10ec4e596e370b
 - Saved: 26 Nov 2026 (posting still live then)
-- Status: APPLIED 26 Nov 2026 via BambooHR. CV uploaded as Javed_Iqbal_CV.pdf. Desired Pay: $3,200/month. Date Available: 11/26/2026. LinkedIn: https://www.linkedin.com/in/javed-iqbal-351124450/. HireFlix video: still pending at time of submission.
+- Status: APPLIED 26 Nov 2026 via BambooHR. CV uploaded as Javed_Iqbal_CV.pdf. Desired Pay: $3,200/month. Date Available: 11/26/2026. LinkedIn: https://www.linkedin.com/in/javed-iqbal-dev07/. HireFlix video: still pending at time of submission.
 
 ## Full job description
 

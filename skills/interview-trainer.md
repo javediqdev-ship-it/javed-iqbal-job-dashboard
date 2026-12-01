@@ -12,7 +12,7 @@
 
 **Javed Iqbal — WordPress Developer, Bedford, Texas, USA. USA citizen. Remote only.**
 - Phone: +1 512-325-6111 — Email: javediqdev@gmail.com
-- LinkedIn: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn: https://www.linkedin.com/in/javed-iqbal-dev07/
 - Portfolio: https://javed-iqbal-portfolio.vercel.app/ (password protected — password is on his CV, never type it into an application form)
 - Experience: **11 years WordPress, 100+ websites.**
   - Rezolvemed — WordPress Developer / Development Manager, July 2015 – August 2021

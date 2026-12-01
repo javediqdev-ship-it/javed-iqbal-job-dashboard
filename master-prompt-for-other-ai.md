@@ -75,7 +75,7 @@ Before you ask Javed anything, check the repo first. If the answer is in the fil
 - Email: javediqdev@gmail.com
 - Phone: +1 512-325-6111
 - Location: Bedford, TX, USA (city only on the CV; the full street address is not in the repo — ask Javed for it when a form requires a complete address)
-- LinkedIn: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn: https://www.linkedin.com/in/javed-iqbal-dev07/
 - Portfolio: https://javed-iqbal-portfolio.vercel.app/
 - Education: BS Software Engineering, University of Okara, 2011–2015
 - Work: Rezolvemed, WordPress Developer / Development Manager, July 2015 – August 2021; Rising Revenue Solutions, WordPress Development Manager, August 2021 – November 2026

@@ -3,7 +3,7 @@
 - Form: https://www.corporatetools.com/jobs/apply/?id=330f9d05-cf43-4a24-9398-146a243f5361
 - First Name: Javed — Last Name: Iqbal — Email: javediqdev@gmail.com — Phone: +1 512-325-6111
 - City: Bedford — State: TX — Position Applying For: Front-End Web Developer
-- LinkedIn Profile Link: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn Profile Link: https://www.linkedin.com/in/javed-iqbal-dev07/
 - GitHub Link: https://github.com/javediqdev-ship-it
 - How did you hear about us?: Other (the listing was found on Jooble, which is not among the options)
 - PDF Cover Letter upload: Javed_Iqbal_Cover_Letter_105.pdf

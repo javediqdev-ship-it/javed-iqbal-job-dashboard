@@ -8,7 +8,7 @@ Standard answers:
 - Email: javediqdev@gmail.com
 - Phone: +1 512-325-6111
 - Location: Bedford, TX, USA
-- LinkedIn: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn: https://www.linkedin.com/in/javed-iqbal-dev07/
 - Website/portfolio: https://javed-iqbal-portfolio.vercel.app/
 - Work authorization: United States citizen, authorized to work in the US, no sponsorship needed.
 - Schedule note (if asked): the posted shifts are 4 PM – 12 AM UTC, which is 10 AM – 6 PM Central from Texas; he can overlap a full Eastern Time working day (9 AM to 6 PM Eastern), so either posted schedule works.

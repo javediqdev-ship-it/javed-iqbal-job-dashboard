@@ -2,7 +2,7 @@
 
 - Form: https://www.wpfarm.com/careers/#apply
 - First Name: Javed — Last Name: Iqbal — Email: javediqdev@gmail.com
-- LinkedIn URL: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn URL: https://www.linkedin.com/in/javed-iqbal-dev07/
 - Position Interested In: WordPress Developer
 - No CV upload exists on this form; the text below is the application.
 

@@ -33,7 +33,7 @@ How applying for a job works, step by step. This file is the living record — u
 - Name: Javed Iqbal. Email: javediqdev@gmail.com. Phone: +1 512-325-6111.
 - Location: Bedford, TX, USA (city only on the CV; the full street address is kept separately with the assistant, not in this repo — use it only for forms that require a complete address).
 - Date Available: if the posting says the start date is Immediate, enter today's date.
-- LinkedIn: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn: https://www.linkedin.com/in/javed-iqbal-dev07/
 - Portfolio: https://javed-iqbal-portfolio.vercel.app/ (do not share its password anywhere in an application; the password is only on the CV itself).
 - Upload the CV with a NUMBERED neutral filename (Javed_Iqbal_CV_<job-number>.pdf) — a different number for every job, never a filename containing the company name.
 - Before uploading, verify the neutral copy is the RIGHT job's CV: copy it fresh from that job's own folder, check its file hash (md5) matches the original CV exactly, and check the title on page 1 matches the job title. Never reuse a neutral copy from another job's folder.

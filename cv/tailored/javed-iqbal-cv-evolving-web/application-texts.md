@@ -27,7 +27,7 @@ No
 USD 41,600 per year
 
 6. LinkedIn profile link
-https://www.linkedin.com/in/javed-iqbal-351124450/
+https://www.linkedin.com/in/javed-iqbal-dev07/
 
 7. Overlap with Montreal working hours (9 AM to 6 PM Eastern), for candidates outside Montreal
 9 hours per day. I am based in Texas (Central Time) and can overlap the full 9 AM to 6 PM Eastern working day.

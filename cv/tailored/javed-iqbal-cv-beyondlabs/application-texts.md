@@ -2,7 +2,7 @@
 
 - Form: https://jobs.dover.com/beyondlabs-cf291676/3b55b80d-ede9-4c4a-b072-bd29681b8d93?src=app
 - First Name: Javed — Last Name: Iqbal — Email: javediqdev@gmail.com — Phone Number: +1 512-325-6111
-- LinkedIn Profile URL: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn Profile URL: https://www.linkedin.com/in/javed-iqbal-dev07/
 - Resume upload: Javed_Iqbal_CV_135.pdf
 
 ## Please show your best work.

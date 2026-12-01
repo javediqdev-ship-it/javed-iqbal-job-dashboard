@@ -10,7 +10,7 @@ Paste this whole prompt as your first message to the new AI. Javed will paste th
 
 - Phone: +1 512-325-6111
 - Email: javediqdev@gmail.com
-- LinkedIn: https://www.linkedin.com/in/javed-iqbal-351124450/
+- LinkedIn: https://www.linkedin.com/in/javed-iqbal-dev07/
 - Portfolio: https://javed-iqbal-portfolio.vercel.app/ (password protected — the password is printed on his CV; **never type the portfolio password into any application form**)
 - Experience: 11 years WordPress, 100+ websites. Rezolvemed, WordPress Developer / Development Manager, July 2015 – August 2021. Rising Revenue Solutions, WordPress Development Manager, August 2021 – November 2026.
 - Education: BS Software Engineering, University of Okara, 2011–2015.
