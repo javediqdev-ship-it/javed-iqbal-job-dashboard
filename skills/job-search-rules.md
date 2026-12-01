@@ -34,7 +34,7 @@ Twice-daily sweeps at 05:00 and 17:00 PKT. Each run: full sweep of all 50 source
 - Aggregator dates (phpjobs.io, Jooble, CodeMind) are re-aggregation dates — always cross-check an original before trusting.
 - Built In text-fetch crawls are stale cache — only a live-browser check decides whether a Built In job is live or closed.
 - DataDriven Corp listings are aggregator-generated fake employer postings — never add without employer-site verification.
-- LinkedIn: no bots, scripts, scraping or automated Easy Apply (ban risk). Read Gmail job-alert emails and public search results only. VPN must be OFF whenever LinkedIn is opened.
+- LinkedIn: NO ACCESS AT ALL (Javed's firm rule, 1 Dec 2026). Never open LinkedIn in any browser, never read a LinkedIn job page, never use Easy Apply, never run LinkedIn public-search checks. Javed handles LinkedIn himself. LinkedIn jobs already on the dashboard stay as Self-apply for him to apply to himself. Gmail job-alert emails may still be read for job leads, but no LinkedIn link inside them is ever opened.
 
 ## Standing skill rule (set by Javed, 26 Nov 2026)
 
