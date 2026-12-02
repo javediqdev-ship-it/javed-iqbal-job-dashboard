@@ -649,3 +649,6 @@ Dashboard was empty on 20 Nov 2026 before this batch, so all jobs below are new.
 
 ## NOTE — 2 Dec 2026 (apply queue, job #226 Hospitable)
 - #226 Product Engineer, Core & Connectivity (Laravel) — Hospitable — HELD, live status NOT verified. The phpjobs text fetch returned a 14-day-old crawl (2026-11-17) for a posting published 4 Nov 2026 (28 days old). A stale crawl does not prove the job is live. Do NOT build a CV or apply until a live-browser check confirms the posting is still open. If confirmed live, the CV must not claim Laravel (unconfirmed for Javed).
+
+## SUBMITTED — 2 Dec 2026 (apply queue, job #232 CMHWorks)
+- #232 Sr. WordPress Developer — CMHWorks, LLC — SUBMITTED 2 Dec 2026 via Indeed (Javed completed the Google sign-in himself). CV Javed_Iqbal_CV_232.pdf uploaded (replaced Indeed's pre-attached older CV_44). Confirmation: Indeed "Your application has been submitted" + My jobs > Applied list shows "Sr. WordPress Developer — CMHWorks, LLC — Applied today on Indeed". No pay figure entered, no assessment started, no details invented.
