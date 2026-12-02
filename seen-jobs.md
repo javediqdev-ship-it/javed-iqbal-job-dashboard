@@ -730,3 +730,6 @@ Dashboard was empty on 20 Nov 2026 before this batch, so all jobs below are new.
 
 ## BLOCKED — 2 Dec 2026 (apply queue, job #227 Better-pros)
 - #227 Senior WordPress Developer & SEO/AEO Lead — Better-pros — NOT SUBMITTED. The phpjobs apply route opened a JobCopilot application form; Javed's email was entered, but the CV upload (Javed_Iqbal_CV_227.pdf) was repeatedly interrupted and never completed, and no application confirmation was shown. Browser task ended without a final result. Still to do: retry the application (CV upload needs to complete) or find an alternate apply route.
+
+## CLOSED — 2 Dec 2026 (apply queue, job #225 Rise Marketing)
+- #225 Laravel Developer — Rise Marketing — ROUTE DEAD, cannot apply. The phpjobs page still displays the role, but its only Apply Now route leads to a Learn4Good listing (Bethlehem, PA, job 5668906168) that states "The job you may have viewed online is no longer listed on this site"; a reload and a Learn4Good search found no matching listing. The second phpjobs listing for the same role leads to a different Learn4Good listing (Haverford, PA, job 5668906174) with the identical message. Both routes dead at the source. Nothing uploaded, no form filled. Marked Rejected in the dashboard.
