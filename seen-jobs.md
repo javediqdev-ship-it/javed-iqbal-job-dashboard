@@ -733,3 +733,9 @@ Dashboard was empty on 20 Nov 2026 before this batch, so all jobs below are new.
 
 ## CLOSED — 2 Dec 2026 (apply queue, job #225 Rise Marketing)
 - #225 Laravel Developer — Rise Marketing — ROUTE DEAD, cannot apply. The phpjobs page still displays the role, but its only Apply Now route leads to a Learn4Good listing (Bethlehem, PA, job 5668906168) that states "The job you may have viewed online is no longer listed on this site"; a reload and a Learn4Good search found no matching listing. The second phpjobs listing for the same role leads to a different Learn4Good listing (Haverford, PA, job 5668906174) with the identical message. Both routes dead at the source. Nothing uploaded, no form filled. Marked Rejected in the dashboard.
+
+## CLOSED — 2 Dec 2026 (apply queue, job #228 CMS Max)
+- #228 Senior Laravel Front-End Architect — CMS Max Inc. — ROUTE DEAD, cannot apply. The phpjobs page still displays the role, but its only Apply Now route leads to a Learn4Good listing (job 5667396625) that states "This job is no longer listed on this site" and "The job you are looking for is not available, or might have been expired and removed"; a reload gave the same message, and Learn4Good searches for the role and for "CMS Max" found no live posting. Nothing uploaded, no form filled. Marked Rejected in the dashboard.
+
+## CLOSED — 2 Dec 2026 (apply queue, job #229 Clearlink)
+- #229 Senior Software Engineer, Wordpress — Clearlink — CLOSED, cannot apply. Built In page states in red: "Sorry, this job was removed at 07:37 p.m. (UTC) on Tuesday, Dec 01, 2026". The page still shows the cached description, but the removal notice confirms it is closed and no longer accepting applications. Nothing uploaded, no form filled. To be marked Rejected in the dashboard (after the CMS Max edit syncs, to avoid two concurrent dashboard edits).
