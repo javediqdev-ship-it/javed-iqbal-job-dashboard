@@ -742,3 +742,131 @@ Dashboard was empty on 20 Nov 2026 before this batch, so all jobs below are new.
 
 ## SUBMITTED — 2 Dec 2026 (apply queue, job #29 ICBI Georgetown)
 - #29 WordPress Designer & Web Developer — Innovation Center for Biomedical Informatics, Georgetown University — SUBMITTED via Indeed. Javed was already signed in to Indeed, so no sign-in was needed. Indeed had pre-attached the older Javed_Iqbal_CV_232.pdf; it was replaced with Javed_Iqbal_CV_29.pdf (verified on the review page). Confirmation: "Your application has been submitted!" and the role appears at the top of Indeed My jobs > Applied with an "Applied" badge. No pay field appeared, no employer questions, no assessment, no cover letter required. No prohibited claims made (no secure forms, no clinical data integration, no 301-redirect migration, no employer described as healthcare). Dashboard note: the jobs-array entry was listed under "Employer unnamed (clinical research database)" and the DEFAULT_REJECTED entry for that name (a mistaken duplicate note) was removed; the company was renamed to the verified employer name and the job marked Applied. Dashboard 234 jobs, 36 Applied.
+
+## WAITING ON JAVED — 2 Dec 2026 (apply queue, job #141 Komodo Health)
+- #141 Senior Web & GTM Engineer — Komodo Health — FORM FILLED, NOT SUBMITTED. Greenhouse form (job-boards.greenhouse.io/komodohealth/jobs/8933245002) is complete except the required "What is your desired salary for this role?" field. Filled: Javed Iqbal, javediqdev@gmail.com, +1 512-325-6111, Bedford TX, CV Javed_Iqbal_CV_141.pdf, portfolio link, sponsorship No, heard via Built In, non-compete No, working preference Fully remote (United States). Pay on the posting: $166,000–$210,000 (SF Bay Area/NYC) and $145,000–$180,000 (all other US locations). Asked Javed 2 Dec for the desired salary figure; the form is left open in the browser tab, ready to submit once he answers.
+
+## MORNING SWEEP — 3 Dec 2026 (05:00 PKT)
+
+- Sources checked: 49 of 50 attempted (LinkedIn skipped entirely per Javed's firm rule, 1 Dec 2026 — no LinkedIn page opened, no LinkedIn link inside Gmail opened). 6 parallel groups + parent Gmail + parent verification (3 CodeMind job pages + Indeed Hecto page by text fetch; Clearlink #229 by live browser). 2 new jobs, dashboard 234 → 236. (Correction: 3 candidates were reported, but Hecto Marketing is already dashboard #202 — see below. Dashboard positions of the 2 new jobs are 235–236; seen-jobs numbering #237–#238 follows the last seen-jobs number #236, since the dashboard stores no numbers.)
+- Gmail: 6 messages since 2 Dec; 3 new since the 2 Dec evening sweep's coverage (2 Dec 11:56 UTC). Bloomerang rejection 2 Dec 18:45 UTC for job #73 (see below). Indeed web-manager alert 2 Dec 18:31 UTC, 17 roles — all marketing/manager (Revalgo Content and Web Marketing Manager $80–90k, Synapse Health Senior Manager Integrated Marketing, WebstaurantStore Web Design Manager Lititz PA, Avant-Garde SEM Manager, Wolfsdorf Rosenthal Content and Media Manager, RR Digital Sr. SEO Lead, EnergyCAP Digital Marketing Manager, Luma Traders E-Commerce Store Manager, Beauty Institute Marketing Manager, TRAILS Demand Generation Manager, Lumenor Marketing and Proposal Manager, Community Phone Product Marketing Manager, Upper Hand Growth Marketing Manager, ALLIANCE NEW ENERGY Marketing Manager, Bayard Marketing Manager) — none WordPress dev, all dropped. Aquent update 2 Dec 14:02 UTC for job #210 (see below). No new LinkedIn job alerts since 27 Nov. No interview invites. Coverage through 3 Dec 00:00 UTC.
+
+## Added to dashboard — 3 Dec 2026, morning sweep (2 jobs)
+237. Senior Backend Developer (PHP / Laravel) — Jack Westin — Remote (100% remote), Full-time, $2,000–$2,500/month, published 11 Nov 2026, score 6/10 — https://jobs.codemind.site/jobs/senior-backend-developer-php-laravel-jack-westin-6af4bb534d995e950feb4832 — Senior PHP/Laravel backend for a US MCAT-prep company's online learning platform; 6+ yrs PHP, Laravel, APIs, queues/Redis, CI/CD, cloud. Caveats: no WordPress work; pay ceiling $2,500/month is low; 22 days old at discovery, added because genuinely never seen before (CodeMind index gap), not a re-aggregation. Verified live by parent text fetch 3 Dec 00:02 UTC. Full record: job-descriptions/237-jack-westin.md.
+238. Senior PHP/Laravel Developer — Interaction Design Foundation (IxDF) — Fully remote organisation, time zone UTC-5 to UTC+8 (includes US Central), Full-time, pay Not listed, posted Not listed (evergreen-style, no date anywhere), score 6/10 — https://jobs.codemind.site/jobs/senior-php-laravel-developer-interaction-design-foundation-6ac00ec0fd6a7fa5d7bc3f14 — Senior PHP/Laravel on a large multi-context platform (30+ sub-domains), clean code, TDD, latest PHP/Laravel, MySQL, Redis, Docker, CI/CD. Caveats: no WordPress work; no pay, no posted date; may be evergreen. Verified live by parent text fetch 3 Dec 00:02 UTC. Full record: job-descriptions/238-interaction-design-foundation.md.
+## CORRECTION — Hecto Marketing is NOT new (already dashboard #202)
+- Website Manager | Wordpress, Wiz & Squarespace — Hecto Marketing — https://www.indeed.com/viewjob?jk=2bf130852e2cf9a9 — NOT added. Group D reported it as a new candidate resolving the held lead, but it is already dashboard #202, added 26 Nov 2026, score 6/10, and Javed himself submitted an application on 26 Nov 2026 at 19:01 PKT (Indeed confirmation "Your application has been submitted!"). Group D's dedupe grep found "only the held entry" and missed the ADDED entry for #202 in seen-jobs.md. The dashboard builder correctly refused the duplicate add (verified in the dashboard source: #202, same Indeed jk=2bf130852e2cf9a9, Applied mark dated 2026-11-26). This is the THIRD time Hecto has been reported as new (29 Nov evening correction also recorded) — the same dedupe lesson applies: check the dashboard jobs array and the seen-jobs.md ADDED sections, not just a text search, before calling a job new. No #239 exists; the job-description file 239-hecto-marketing.md was removed. The Indeed page was verified live by the parent 3 Dec 00:00 UTC (published 24 Nov 2026) — the verification stands, only the "new" conclusion was wrong.
+
+## REJECTED — 3 Dec 2026 (job #73 Bloomerang)
+- #73 Sr. Software Engineer (PHP + React/Typescript) — Bloomerang — REJECTED. Bloomerang Talent Team email (Greenhouse, no-reply@us.greenhouse-mail.io) received 2 Dec 2026 18:45 UTC, subject "Application Update From Bloomerang" (Gmail id 1a238131f0f7aebe): "After reviewing your application, we've decided to pursue discussions with other candidates at this time." Dashboard marked Rejected with key "Bloomerang". Note: the dashboard already carried a DEFAULT_REJECTED entry for "Bloomerang" dated 26 Nov with the reason "Not a WordPress role"; the builder updated it in place to the actual declined-application reason with date 2026-12-03 (a second same-key entry would have been shadowed and never displayed).
+
+## Application update — 3 Dec 2026 (job #210 Aquent)
+- #210 WordPress Developer & Website Support Specialist — Aquent — still Applied. Aquent email 2 Dec 2026 14:02 UTC (Gmail id 1a23710a6bc0b14f): hiring manager still reviewing candidates, no interviews scheduled yet. Aquent asks Javed to complete the Initial Interview Questions and his profile via talent.aquent.com quick-apply/214665 (50 other candidates have already completed theirs). Javed's action, not Muse's. No dashboard change.
+
+## Held — 3 Dec 2026, morning sweep
+- Veeva Systems Senior Technical Consultant – Front-end Development — still listed on WWR (published 1 Dec 22:20 UTC); travel up to 25% + proprietary Veeva platform unchanged. Stays HELD.
+- Mad Barn #218 — still listed (WWR 28 Nov, Remotive 29 Nov, RemoteFirstJobs, Jobgether); still Canada-authorised only. NEW CAVEAT recorded on the dashboard: Jobgether posting verified 3 Dec 2026 states applications are accepted only from those authorised to work in Canada, with no visa sponsorship — https://jobgether.com/offer/6b0a753a1870ab7f4cd5af9a-senior-word-press-woocommerce-engineer. Stays HELD.
+- Awesome Motive WordPress Developer (Remote – Florida) — NeatSpark mirror still live; published date on the mirror ROLLED 1 Dec → 2 Dec (re-aggregation refresh, not a verified original date). Texas eligibility confirmed. Stays HELD only on the unverified date; would be ~9/10.
+- Awesome Motive Junior WordPress Developer (WPCode) — startup.jobs page live, remote confirmed, still no date anywhere. Stays HELD; original recorded closed 6 Jul 2026.
+- Keywordise "WordPress Developer, Remote US" — still HELD (unnamed employer, AI auto-apply only).
+- Spruce Technology Inc. WordPress Developer (Dice) — STILL HELD. Freelanly mirror unchanged ("Ranga Reddy", published 30 Nov 2026, 6–12 month contract). Dice search still resolves only to the company-profile page — no individual Dice job link. Remote/USA still unconfirmed; would be ~9/10 if confirmed.
+- 10up Lead Web Engineer (Glassdoor, $80–140k, remote anywhere) — job page re-opened live, still no posted date anywhere. Still HELD.
+- Skyrocket Studios Mid-Level Developer (Working Nomads) — detail page re-fetched fresh; still no date, location or pay. Stays HELD.
+- INFUSE Lead Frontend & WordPress Developer — date conflict stands (12 Nov vs 6 Nov); US eligibility unverified. Stays HELD (now 21 days ago).
+- Robert Half Mid-Level Web Developer — no location/remote statement, client unnamed, no apply route. Stays HELD. The Robert Half Charlotte $80K–$110K snippet reappeared with no individual link — unverifiable, not a second lead.
+- Eliassen Group Full Stack PHP Developer (phpjobs.io, $70–80/hr, published 26 Nov) — still HELD (same title/company dropped from Jooble for day-1 on-site onboarding; needs live-browser verification).
+- Djinni 207041 Wordpress developer — detail page re-fetched fresh; still live, still no company, location, pay or date. Stays HELD.
+- Rank Explore Junior Full-Stack Engineer (PHP/WordPress), Djinni 860439 — STILL HELD, unchanged: posting still entirely Ukrainian, English level "None", $800/month, updated 2 days ago. US/English eligibility still cannot be confirmed; ~3/10 if eligible.
+- WP Farm WordPress Support Engineer / Migration Specialist / Performance Engineer — same 15 roles, still no dates or per-role links. Stays HELD.
+- Remote.co Webmaster, Colorado — still unverifiable (sign-up wall, titles stripped; one untitled "Remote in CO, $68–75k" card may be it but cannot be confirmed). Stays HELD.
+- Web & Email Developer — Contactica (Contáctica) — NEW HELD: CodeMind, published 17 Nov 2026, WordPress + HTML email development, WPML, 2+ yrs, would score ~6/10 if US-eligible — https://jobs.codemind.site/jobs/web-email-developer-6afd9ea57a048bc71c0e09fc — no location on the listing; company HQ Puerto Rico/Colombia, sibling roles prefer PR/Colombia-based candidates with periodic in-person collaboration. US eligibility unconfirmed.
+- Software Engineer (Junior/Mid) AI-Native Full-Stack — York Towers (Dwelleo) — NEW HELD: CodeMind, published 27 Nov 2026, Full-time, Junior (1–2 yrs) or Mid (2–4 yrs), pay Not listed, would score ~6/10 if fully remote — https://jobs.codemind.site/jobs/software-engineer-junior-mid-ai-native-full-stack-york-towers-6b09ce880684d913eb6cc240 — location literally reads "Remote / Hybrid — to confirm"; hybrid fails the remote-only rule as stated. Product is a Saudi Arabia real estate marketplace (Dwelleo).
+- SITESQUAD eCommerce Software Developer (SimplyHired) — HELD, no date/link, unchanged.
+- SavageOne WordPress Developer (Jooble) — HELD, US eligibility unverified, unchanged.
+- Somewhere WordPress Developer, $2,000–3,000/month (Jooble) — HELD, probable Pavago #137 duplicate, no individual link, unchanged.
+- All other held leads unchanged (MERAK Systems, Tripleview, boberdoo, Kinsta WP Dev, CreateApe, Xenetix, TalkNMore, EDN, MAD Studios, Kalen Marketing, ZipRecruiter/Dice leads without links, etc. — none surfaced on this sweep's sources).
+
+## Held → dropped — 3 Dec 2026, morning sweep
+- Real Estate Transition Solutions WordPress Developer (jobs.wordpress.net, posted 26 Nov, $35–85/hr) — HELD → DROPPED: absent from the jobs.wordpress.net board index on two consecutive fresh crawls (2 Dec evening 9 positions, 3 Dec morning 8 positions); detail page renders only from a cached crawl (2 Dec 23:17 UTC). Delisted/expired. (The 1 Dec history already recorded this drop; the held-carried-forward lists had not caught up — now settled.)
+- PRI Global WordPress Engineer — HELD → DROPPED (location): traceable roles are India-based only (Bhubaneswar, Dindigul, Kochi, etc., night shift 7:30 PM–3:30 AM IST); the other PRI Global lists only an on-site Power Electronics Engineer in Ottawa. No individual link on any Group E source, no date. Fails USA/Canada/UK.
+- Full-Stack Developer (October CMS) — Talent Shore — candidate → DROPPED (not held): CodeMind, published 8 Nov 2026, Remote, pay Not listed — https://jobs.codemind.site/jobs/full-stack-developer-october-cms-talent-shore-6af1cbb5e6277b5da9d3f649 — requires proven, deep October CMS expertise (Twig, AJAX framework, RainLab plugins), a niche CMS Javed has no recorded experience with; not WordPress. Score 4/10. Verified live by parent text fetch 3 Dec 00:03 UTC.
+
+## Unresolved held lead — 3 Dec 2026
+- Remotescape PHP/WordPress Engineer (28 Nov, employer unnamed, ~9/10 if US-eligible) — UNRESOLVED: the lead appears in NEITHER seen-jobs.md NOR any 2 Dec group sweep file. A site-scoped search found only one 28 Nov Remotescape WordPress listing: "IPL Content Writer / News Editor (WordPress)" — a content role, dropped (see below). No matching engineer listing could be located. Needs the original link or confirmation of its source before it can be held or dropped. Not treated as a held lead without a link.
+
+## Dropped — 3 Dec 2026, morning sweep (first time recorded)
+- Uncanny Owl WordPress Developer — WWR, original 4 Feb 2026, evergreen; WWR link now redirects to general search. Dropped on age.
+- Hunt St Senior Integration Developer (Remotive, 26 Nov) — Philippines-only. Dropped.
+- Colab Full Stack Developer (Remotive, 26 Nov) — India-only. Dropped.
+- Veeva IT Consultant – Solutions Architect / System Analyst – Cloud CRM (WWR) — Hungary, Europe-authorised only. Dropped.
+- Dr. Kaske Full Stack WordPress Developer (WWR) — India, Apr 2026. Dropped.
+- remote-jobs.com WordPress/PHP role (published 2 Dec) — requires two days in the office per week; hybrid. Dropped.
+- A.Team Senior Independent Software Developer — not WordPress work, task-based marketplace. Dropped.
+- Automattic Support Engineer, VIP (Working Nomads) — support role, not dev, ~62 days old. Dropped.
+- COLAB Senior WordPress Developer (Himalayas, 25 Nov) — Pakistan remote only. Dropped.
+- Newsweek Backend Software Engineer (Himalayas, 24 Nov) — Argentina only. Dropped.
+- f+p Senior WordPress Developer (Himalayas/RemoteRocketship, 18 Nov) — Poland only, Polish required. Dropped.
+- WordPress Developer — MultiplyMii (Jobgether) — Remote from Asia. Dropped.
+- WordPress Developer (AI First) — Brand & Bot (Jobgether) — Remote from South America. Dropped.
+- WordPress Developer — TechKnowledgeHub.org (Jobgether, 24 Nov) — Asia/South Asia/APAC/India only. Dropped.
+- SEO & AEO Specialist with WordPress Development — BetterPros (Jobgether) — SEO role, not development. Dropped.
+- Digital Marketing Specialist / WordPress Developer — Sryde Digital Marketing (Jobgether) — 30+ days, marketing-primary role. Dropped.
+- Front End Developer — Makpar (Remote Frontend Jobs, 1 Dec) — hybrid possible, federal program, no WordPress. Dropped.
+- WordPress and React Developer — PrettyWP (Built In, 28 Oct) — outside window. Dropped.
+- WordPress Developer - Remote — Wati (Built In, 31 Jul) — far outside window; fluent Mandarin required. Dropped.
+- Opening of Wordpress developer — Solwin Infotech (SmartRecruiters) — Surat, India OR Remote; no USA/Canada/UK eligibility. Dropped.
+- Figma to WordPress Landing Pages Developer — MaxAccelerate (Workable) — Remote UAE, 1 year old. Dropped.
+- Web Developer (React / WordPress - In-Office Philadelphia Suburbs) — Nexvel (Workable) — on-site, Elkins Park PA. Dropped.
+- Web Developer (WordPress) — UNI-PHARMA S.A. (Workable) — on-site, Kifisia, Greece. Dropped.
+- Web Designer — Steady Vision (Workable) — Remote Boston MA, 2 years old. Dropped.
+- Web Developer — Steady Vision (Workable) — Remote Boston MA, 2 years old. Dropped.
+- Technical Web Project Coordinator — Design Shopp (Workable, 18 Nov) — coordinator role, not a developer role. Dropped.
+- Senior IT & Website Officer - Work from home — Twoconnect (Workable, 30 Oct) — Philippines hours/location. Dropped.
+- Digital Marketing Virtual Assistant — Winning Assistants (Workable, 19 Oct) — VA role, Philippines, $6–7/hr. Dropped.
+- Senior Outsourced PHP Developer — Secure IQ Services (Workable, 15 Jul) — Philippines, custom-PHP app role. Dropped.
+- IPL Content Writer / News Editor (WordPress) — Remotescape, published 28 Nov 2026 — content-writing role, not a developer role. Dropped.
+- Senior Software Engineer — NMI (CodeMind, 14 Oct) — C#-led payments-platform role, not WordPress/PHP-primary. Dropped.
+- WordPress Developer — Cali Super Soil freelance e-commerce role (SimplyHired, 28 Nov) — stays DROPPED: freelance gig, posting itself states no pay, hours or terms; a case study confirms the underlying site is WordPress/WooCommerce, but the posting has no terms to apply on. Parent re-decision: stays dropped.
+- Coalition Technologies Remote WordPress Developer — Indeed re-published 2 Dec 2026 — DROPPED again: evergreen re-post of the 9 Nov 2026 original, already dropped on age "despite reposts". A fresh aggregator date on the same role is not a new posting.
+- Robert Half WordPress Developer, Buckner KY ($80–100k, 30 Nov) — DROPPED: Robert Half's own site states "onsite". Fails remote-only.
+- AppMySite WordPress Plugin & API Developer — Date Opened 05/01/2023, Published 28 Apr 2026 — DROPPED: evergreen, 2023 original.
+- Web3 Frontend Developer (unnamed, Indeed, 22 Jul 2026) — React/TypeScript crypto role, no WordPress/PHP. Dropped.
+- Moving Traffic Media SEO Specialist (Remote/WFH, 19 May 2025) — SEO role, not dev, age. Dropped.
+- CueCamp WordPress Developer (SimplyHired) — Published 2022-12-21. Dropped on age.
+- Hello World PHP Developer — evergreen, date verified 2 Mar 2026. Dropped.
+- VELAIO WordPress senior developer — LATAM-only, July 2026 original. Dropped.
+- Teal Media Senior Back-end WordPress/PHP Developer — published 4 Aug 2026, age. Dropped.
+- Robert Half Charlotte / Palo Alto / Ridgeland / Oklahoma City / Daytona Beach roles — on-site, or no remote evidence, or outside window. Dropped.
+- Cynet Senior Web Developer & Marketing Technology Specialist — Published 21 Oct 2026, outside window (duplicate of #74). Dropped.
+- OnPay Senior Web Developer, Marketing — Published 27 Oct 2026 — borderline, NOT added (27 Oct original, already recorded as borderline).
+- Farlo WordPress/PHP Developer (Canada posting) — Canada-based required. Dropped.
+- Berkeley Middle East PHP Developer — Lahore, Pakistan. Dropped.
+- WEBSITER WordPress Web Designer — Rawalpindi, Pakistan, Rs pay. Dropped.
+- Djinni: Product SEO Specialist / Senior Product SEO Specialist (RISK inc, Europe/Ukraine), Growth Marketer (Therapy Innovations, Ukraine), Junior+ Backend Developer (Bulls-media, onsite Kyiv), Tech Specialist / Web and Infrastructure Specialist (Fellows.team, English None, gambling), SEO Middle / SEO Junior (773 media, iGaming) — all dropped (not WordPress dev / not US-Canada-UK remote).
+- Toptal: evergreen mirror posting (senjob.com) — talent-network evergreen, not a job. Dropped.
+- Gun.io: same 4 anonymous roles as past sweeps, none WordPress/PHP, no companies/links/dates. Dropped.
+- Indeed web-manager alert roles (2 Dec): all 17 marketing/manager roles listed above — none WordPress dev. Dropped.
+- No Junior WordPress / Junior Developer role posted in-window was found on any board this sweep. The only junior listing surfaced was a Dice "Junior WordPress Developer" snippet with no company, no link and a contradictory description ("13 years of WordPress experience") — unverifiable, dropped.
+
+## Sources that could not be checked / coverage limits — 3 Dec 2026, morning sweep
+- WPhired — HTTP 403, 19th consecutive failure (Cloudflare Error 1000 DNS misconfiguration per 1 Dec live-browser check). Search fallback: no listings.
+- RemoteWorks — direct fetch failed again (no extractable content, same as every prior sweep); search index returned no WP listings. Board unverifiable.
+- Prairie — board index still won't fetch; individual job page fetched live (Fieldguide Senior Product Designer, published 1 Dec 2026); domain resolves, board still up; site search found no Prairie WordPress listings.
+- ZipRecruiter — HTTP 403 (search-index fallback only; index crawl ~23 days old).
+- Built In — HTTP 403 (search-index fallback only). Clearlink job page also 403 in text fetch — re-verified by parent live-browser check 3 Dec 00:03 UTC (see below).
+- Glassdoor — only 1 of 356 listings extractable (same limitation as every prior sweep).
+- Dice — titles stripped (13+ company listings unresolved: Leidos, VTG, SAIC, Redhorse, CACI, OneTrust, Howard CC, CUNY, UGA, Infojini, Apptad, Skill, CONFLUX SYSTEMS).
+- Google Jobs — no extractable content (search-index fallback only).
+- Hired — no longer a public job board (redirects to LHH corporate page, no listings).
+- Authentic Jobs — board renders no listings in text fetch; search surface returns blog articles only.
+- CodeMind — assigned URL 404s; real board jobs.codemind.site checked instead; full listing count not enumerable from the index.
+- Gun.io — assigned URL 404s; real /jobs/ page checked instead.
+- JustRemote — renders no listings. RemoteRocketship — cards beyond the first ~20 not enumerable (one "6 hours ago" Full Stack card and one automotive WooCommerce card unidentified; filtered-page open hit an upstream 429, not retried). RemoteFirstJobs — first ~20 of 106 only. Himalayas — jobs page strips titles (IC/BE/HH cards unidentified). OpenToWorkRemote — search filter ignored (generic feed). DailyRemote and Working Nomads — JS-rendered (search-index fallback only). RemoteOK — titles not exposed (board claims 28 results, only 4 surfaced). Remote.co — titles stripped, sign-up walls. Remotive — direct fetch is a 336-day-old stale crawl (search fallback used). We Work Remotely — direct fetch is a partial dump (search-index fallback used). FlexJobs — direct page fragments-only behind paywall (search-index fallback). Jobgether — direct page is a JS landing (search-index fallback via WordPress category page). Jobfound — homepage crawl 4 days old (search-index fallback). phpjobs.io — only ~13 of 929 listings enumerable via text fetch. Turing — talent-network page only, no individual listings. Recruiter.com — /jobs returns the site's 404 page; not a job board, no listings. Arc.dev — full jobs board behind sign-up; search-index fallback returned developer-profile pages only.
+- LinkedIn — skipped entirely per Javed's firm rule (1 Dec 2026). No LinkedIn page opened, no LinkedIn link inside Gmail opened.
+
+## Parent verification — 3 Dec 2026, morning sweep
+- Clearlink #229 — CONFIRMED STILL REMOVED by parent live-browser check 3 Dec 00:03 UTC: the Built In job page still shows in red "Sorry, this job was removed at 07:37 p.m. (UTC) on Tuesday, Dec 01, 2026". The Built In company page still listing it under "Recently Posted Jobs" is stale cache (same pattern as SpecterOps #16). #229 stays Rejected; do not re-add.
+- Komodo Health #141 — STILL LIVE. Greenhouse page fetched fresh 3 Dec 00:00 UTC (Group E); full posting renders (Web & GTM Engineer, #LI-Remote, $145–180k other US / $166–210k SF/NYC). Application form left untouched; still waiting on Javed for the desired-salary figure.
+- Jack Westin #237, Interaction Design Foundation #238, Talent Shore (dropped) — verified live by parent text fetch 3 Dec 00:02–00:03 UTC on the individual CodeMind job pages.
+- Hecto Marketing — verified live by parent text fetch 3 Dec 00:00 UTC on the individual Indeed job page (published 24 Nov 2026) — but NOT new: already dashboard #202, Applied 26 Nov 2026 (see CORRECTION above).
+- Mad Barn #218 caveat — Jobgether posting read in full by Group C: Canada-authorised only, no visa sponsorship. Recorded on the dashboard detail page.
