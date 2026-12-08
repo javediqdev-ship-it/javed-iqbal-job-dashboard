@@ -30,6 +30,11 @@ Work includes custom WordPress themes, components and plugins aligned to a share
 - SEO principles.
 - Employees working remote must provide a stable internet connection of at least 300 Mbps.
 
+## Application status
+
+- **8 Dec 2026:** application attempted via CodeMind's only route ("View on Indeed") — the Indeed posting (jk=a5de916ed483b004) has expired ("This job has expired on Indeed"), no Apply button. Browser searched Indeed for a live reposting (job title, job ID IYK-739400, "Iyka" remote and unfiltered) — no Iyka jobs found. Nothing submitted. CodeMind listing itself still displays but was last checked open 2 Dec 2026.
+- **Alternative route:** the same client role is posted by Sligo Software Solutions on Jooble (published 3 Dec 2026, recruiter Katta Dasharatham, Recruiting Team Lead) — application attempted via Sligo on 8 Dec 2026 (result pending). If Sligo submits, record #245 as Applied via Sligo; if Sligo is also closed, mark #245 Rejected (expired).
+
 ## Caveats
 
 - Staffing-firm posting (Iyka); the same client role is also posted by Sligo Software Solutions on Jooble — do not add Sligo separately, apply via Iyka. The Sligo hold is resolved: the Iyka posting is the same underlying client role, word for word (same higher-education institution client, same hiring-manager title, same 300 Mbps remote-internet line, same duties/qualifications).

@@ -35,6 +35,10 @@ Owns and extends WhatConverts' WordPress plugin so customers can set up and use 
 - $100 monthly home-office stipend.
 - Company-provided devices.
 
+## Application status
+
+- **8 Dec 2026: APPLIED.** Submitted on the employer's own Gem application page (Req ID R29), confirmation "Congratulations! Your application for WordPress Plugin Developer has been received!". No confirmation number beyond Req ID, no email confirmation on the page. CV Javed_Iqbal_CV_246.pdf (md5 98d9037a). LinkedIn URL https://www.linkedin.com/in/javed-iqbal-dev07, sponsorship No (USA citizen). Plugin field: portfolio link + truthful note that his plugin work is custom client plugins, not published on WordPress.org — no plugin link, install numbers or release invented (Javed: "no plugin"). Requested salary entered as "Negotiable" (field required, accepted text; per the applying skill, never anchor low on a high-range role). No REST API, OAuth, webhook, PHPUnit, CI/CD or WordPress.org release experience claimed. No Gem account created ("Apply without saving"). Obstacles cleared: Gem page first loaded blank (restored), submitting triggered an hCaptcha (solved).
+
 ## Caveats
 
 - The $90k–$140k/yr figure is the board's estimate, not a salary stated by the employer. If a pay field appears, leave it blank (employer range far above his rate).
