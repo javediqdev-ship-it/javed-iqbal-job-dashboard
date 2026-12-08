@@ -37,6 +37,13 @@ Send a resume plus links to 3–5 live websites he has worked on, with a brief d
 - Meyers Creative's own site (meyerschicago.com) has no careers page and no job listing; the only route is a general contact form (name, email, message — no CV upload, no email address shown).
 - Result: this job cannot be applied to through a proper application route right now. Do NOT submit through the general contact form as a substitute. Held until a working apply route or a direct email address is found.
 
+## Application route check — 8 Dec 2026 (JobLeads, FAILED at final step)
+
+- MediaBistro listing found live (posted 19 days ago, $72,000–$85,000/yr): https://www.mediabistro.com/jobs/3543737528-web-development-lead-senior-wordpress-developer-at-meyers-creative-chicago-il — its "Apply on Company Site" button goes through a referral interstitial to JobLeads: https://www.jobleads.com/us/job/web-development-lead-senior-wordpress-developer-at-meyers-creative-chicago-il--chicago--eef1ccb3c14e8f082a8ff4e77bf7b4d43
+- Javed signed in to JobLeads himself via Google. Tailored CV Javed_Iqbal_CV_27.pdf (MD5 de64caad21bb1768f80dade1806fb554, QA-passed 8 Dec 2026) uploaded; JobLeads resume builder completed all 5 steps (template, personal data, work experience Bedford Texas USA, education Okara Pakistan 2011–2015, references removed, consent box ticked with zero references). Builder misread dates twice (Jul 2021–Oct 2026, Jun 2015–Jul 2021, education 2010–2014) — all corrected to the true dates. Tailored resume + cover letter generated (cover letter carries the portfolio note). No skills added, no payment, no paid service.
+- JobLeads does NOT submit to the employer: it only prepares documents. Its "Continue to application" opens rogerscolehomes.com (https://rogerscolehomes.com/joblib/job/web-development-lead-senior-wordpress-developer-at-meyers-creative-chicago-il-Vjg3L0s3UndNS3lGemR0UEVDelpOQjl5SFE9PQ==), whose "Apply Now" opens an EMPTY modal (no form, fields, link or email) — tried 3 times across two browsers. JobLeads shows Prepared (1), Applied (0). NOT applied.
+- Remaining route: LinkedIn posting (Javed applies himself): https://www.linkedin.com/jobs/view/web-development-lead-senior-wordpress-developer-full-time-designer-at-meyers-creative-4480246656
+
 ## Unconfirmed skills for this job — ask Javed before claiming any of these on a CV
 
 Pantheon (or which comparable managed hosting with Git workflows), cookie-consent tools (OneTrust / Cookiebot / CookieYes / Termly), GA4 and Google Tag Manager setup, Figma / Adobe XD handoff work, ADA / WCAG accessibility standards work, SASS, HubSpot / CRM integrations, multilingual / translation plugins, headless CMS.

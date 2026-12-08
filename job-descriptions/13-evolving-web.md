@@ -22,3 +22,6 @@ The Workable form was filled completely (CV Javed_Iqbal_CV_13.pdf attached, summ
 
 ## Update — 26 Nov 2026: moved to Self-apply
 The user decided the same evening: both Cloudflare-blocked applications (this one and #135 Beyondlabs) will be applied to by Javed himself, separately, later. The job is tagged Self-apply on the dashboard and stays in New Jobs. Everything needed is saved: the seven screening answers and cover letter in cv/tailored/javed-iqbal-cv-evolving-web/application-texts.md and the CV Javed_Iqbal_CV_13.pdf. The filled form in the cloud browser was never submitted.
+
+## Status — 8 Dec 2026: CLOSED, not applied
+Workable posting shows "This job is not available anymore" (checked in live browser 8 Dec 2026, reloaded once, same message). No form, no Apply button. Nothing submitted. CV Javed_Iqbal_CV_13.pdf stays saved. To be marked Rejected in the next dashboard batch sync.

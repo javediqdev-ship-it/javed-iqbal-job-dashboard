@@ -18,3 +18,6 @@ Unconfirmed for Javed if this job is pursued: Figma-to-production work, headless
 - Searches found this job only on the Workcore mirror. No listing on Solomon Page's own website was found, and the LinkedIn original was not located.
 - A staffing firm's mirror on an unrelated aggregator domain is not a proper or safe submission route for Javed's personal details and CV.
 - Result: HELD until the original posting (employer site, the firm's own job board, or LinkedIn) is located. If the original is on LinkedIn, Javed applies himself there under the standing LinkedIn rule.
+
+## Route check — 8 Dec 2026: still no original found
+Two searches (Solomon Page Full Stack WordPress Developer healthcare; solomonpage.com jobs WordPress Developer) found no original posting — only Solomon Page's FAQ page saying to use their job board, and other Solomon Page roles. The Workcore mirror (20 Nov 2026) remains the only trace. Stays HELD. If the original is on LinkedIn, Javed applies himself there (LinkedIn set aside for now, 8 Dec 2026).

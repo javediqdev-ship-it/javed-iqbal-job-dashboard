@@ -12,3 +12,6 @@ Hands-on web developer for a digital marketing / lead-generation business: build
 ## Status — 26 Nov 2026: CLOSED, not applied
 
 The role has expired at source. ZipRecruiter's copy states the post expired (about 23 Nov 2026) and applications are no longer accepted; Dice shows the job as no longer available; and the role does not appear on Talent Groups' own jobs board (55 positions listed, searches for the title and Tampa return nothing). The Jooble and Lensa copies still visible are stale scrapes; Jooble's Apply route leads to Lensa, not to the agency. Nothing was submitted.
+
+## Status — 8 Dec 2026: CLOSED re-confirmed
+Programming Job Board copy still renders the full description (crawled 6 Dec 2026) but it is a stale scrape: the role expired at source 23 Nov 2026 (see 26 Nov check above). The dashboard still wrongly shows this entry as self-apply — the Rejected key was never added for the Programming Job Board entry (only the Jobfound distinct key is Rejected). To be fixed in the next dashboard batch sync: add "Talent Groups" to DEFAULT_REJECTED and remove it from DEFAULT_SELF_APPLY.
