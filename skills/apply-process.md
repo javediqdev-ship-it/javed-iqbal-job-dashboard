@@ -47,7 +47,7 @@ How applying for a job works, step by step. This file is the living record — u
 ## Never skip a form field silently (Javed's direction, 26 Nov 2026)
 - Look at every field on every application form deeply. Never leave a field blank and move on without saying so — that feels like careless AI work.
 - Every field is either filled truthfully from Javed's confirmed details, or reported to him before moving on.
-- Voluntary demographic questions are filled truthfully, not left blank: Gender Male, Race Asian, Hispanic/Latino No, Veteran Status not a protected veteran (no military service; whole history is civilian WordPress work).
+- Voluntary demographic questions are filled truthfully, not left blank: Gender Male, Hispanic/Latino No, Veteran Status not a protected veteran (no military service; whole history is civilian WordPress work). Race/Ethnicity: NEVER answer Asian. Whenever an "I do not wish to answer" / "Decline to state" option exists, select that instead. (Rule set by Mubashir, 8 Dec 2026.)
 - Consent questions (text messages, emails) are never defaulted to No. His phone and email were provided for contact about the application, so consent to application updates is Yes. If a consent is ever unclear, ask Javed — do not guess No.
 - If any field cannot be filled truthfully, stop and ask Javed rather than skipping it.
 
