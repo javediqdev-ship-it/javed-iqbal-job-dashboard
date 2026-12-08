@@ -1531,3 +1531,8 @@ Dashboard was empty on 20 Nov 2026 before this batch, so all jobs below are new.
 - Vercel redeploy and GitHub push NOT done this run: both need Javed's token / GitHub access, not available in this detached run. Dashboard HTML updated via artifact edit; the public Vercel copy will need a redeploy with Javed's access.
 - Backup: backup_round.py run with round name sweep-2026-12-08-0500 (see backups/2026-12-08-*/MANIFEST.txt).
 - No LinkedIn opened at any point by any group or the parent.
+
+## 8 Dec 2026 — LinkedIn self-apply run (user applied himself; Muse never accessed LinkedIn)
+247. Senior Full Stack Developer — GeorgiaTEK Systems Inc. — Remote US, Contract — found 8 Dec 2026 on the company's LinkedIn jobs page (job 4491971135) — APPLIED 8 Dec 2026 via Easy Apply, CV #247. Screening showed a Java/Spring/Jenkins stack; answered 0 years truthfully.
+- Applied in the same run: Bixal Lead Developer #60 (Teamtailor), Aditi Consulting #37, ConsultNet #38, Crossing Hurdles #39, LingaTech #40, Swoon #41, Stevens #43 (employer form, $60-80/hr 1099).
+- Rejected in the same run (all verified 8 Dec 2026): Farlo #45, Nexcess #23, TalentHop #33 (LinkedIn closed); Synthires Developer + Engineer postings (closed, AI-training gig, not WordPress); CVS Health #42 (Python/TypeScript data role, not WordPress); Matricstek #51 (posting gone, only a fresher SQL internship live); Results Direct #57 (company page shows no jobs).

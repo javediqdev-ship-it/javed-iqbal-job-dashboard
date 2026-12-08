@@ -7,6 +7,7 @@ Texas, USA • Remote Only • USA Citizen
 Phone: +1 512-325-6111 • Email: javediqdev@gmail.com • Address: Bedford, TX, USA
 
 Portfolio: https://javed-iqbal-portfolio.vercel.app/ — Password: javed2026
+LinkedIn: https://www.linkedin.com/in/javed-iqbal-dev07/
 
 ## Summary
 
