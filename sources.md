@@ -22,6 +22,15 @@ Pay/date = "Not listed" where the source lists none.
   detail page. Every checked job goes in seen-jobs.md (added / held / dropped
   with the reason). After every round, run backup_round.py.
 
+## A0. TalentHop — CHECK FIRST (added 8 Dec 2026 at Javed's direction)
+0. TalentHop — https://talenthop.com/ — remote-job discovery platform,
+   "100% verified remote listings". Javed says many jobs come on it.
+   Individual job links are https://www.talenthop.com/apply-with-ai/<id>.
+   No public search URL found; check via site search for WordPress roles.
+   WARNING: verify remote status against the EMPLOYER'S OWN posting —
+   TalentHop's "Remote" tag has been wrong before (ICW Group Web Developer,
+   dropped 5 Dec 2026 as office-based in San Diego despite the Remote tag).
+
 ## A. WordPress-specific boards (check FIRST)
 1. WordPress Jobs — https://jobs.wordpress.net/
 2. WPhired — https://www.wphired.com/
@@ -74,7 +83,7 @@ Pay/date = "Not listed" where the source lists none.
 42. Authentic Jobs — https://authenticjobs.com/?search=wordpress
 43. phpjobs.io — https://phpjobs.io/jobs
 44. Djinni — https://djinni.co/jobs/?keywords=wordpress
-45. CodeMind — https://codemind.com/jobs
+45. CodeMind — https://jobs.codemind.site/jobs (sources.md previously listed https://codemind.com/jobs, which 404s; corrected 6 Dec 2026 — the live board is jobs.codemind.site)
 
 ## E. Developer / freelance platforms (remote contracts only, no gig marketplaces)
 46. Arc.dev — https://arc.dev/remote-jobs
