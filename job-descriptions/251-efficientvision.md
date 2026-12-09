@@ -17,4 +17,4 @@ Strong fit: Figma-to-WordPress, performance, security, accessibility are core Ja
 
 Caveats: re-check EfficientVision's careers page before applying; the Apply Now button destination was unverified without clicking; the salary figure is a board estimate only, not employer-stated pay.
 
-Unconfirmed for Javed if pursued: Figma-to-production work, AI-assisted development workflows.
+Unconfirmed for Javed if pursued: AI-assisted development workflows (AI coding assistants such as Copilot, Cursor, Angie, Figma MCP). Figma-to-WordPress is a confirmed core strength (Figma/XD on confirmed list); do not claim AI-tool experience.

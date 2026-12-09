@@ -2212,7 +2212,8 @@
     { key: "Iyka", date: "2026-12-08", cv: "Javed_Iqbal_CV_245.pdf", reason: "Applied 8 Dec 2026 via email to the SpruceTech recruiter at rreddy@sprucetech.com, from the Corp to Corp posting of the same client role (https://corptocorp.org/wordpress-developer-6-12-months-remote-usa/). CV Javed_Iqbal_CV_245.pdf attached to the email. The CodeMind/Indeed route had expired and the Sligo/Fitly window expired waiting for sign-in, so the email route was used. No confirmation reply received yet." },
     { key: "Windmill Strategy", date: "2026-12-09", cv: "Javed_Iqbal_CV_252.pdf", reason: "Applied 9 Dec 2026 by Javed himself on the employer's own form (Designer/Developer, job #252). CV Javed_Iqbal_CV_252.pdf used. Confirmation page: \"We've received your application and will reach out to you when we need more information.\"" },
     { key: "EfficientVision", date: "2026-12-09", cv: "Javed_Iqbal_CV_251.pdf", reason: "Applied 9 Dec 2026 by Javed himself on the employer's Zoho Recruit form (Senior WordPress Developer, job #251). CV Javed_Iqbal_CV_251.pdf used. Confirmation: \"Success! Thank you. We will get back to you soon...\"" },
-    { key: "Mimic Proxy", date: "2026-12-09", cv: "Javed_Iqbal_CV_248.pdf", reason: "Applied 9 Dec 2026 by Muse via email on Javed's instruction to gigantic@mimicproxy.io (WordPress and Elementor Developer for VPS Hosting Website, job #248). CV Javed_Iqbal_CV_248.pdf attached to the email. Project cost quoted $1,000 USD." }
+    { key: "Mimic Proxy", date: "2026-12-09", cv: "Javed_Iqbal_CV_248.pdf", reason: "Applied 9 Dec 2026 by Muse via email on Javed's instruction to gigantic@mimicproxy.io (WordPress and Elementor Developer for VPS Hosting Website, job #248). CV Javed_Iqbal_CV_248.pdf attached to the email. Project cost quoted $1,000 USD." },
+    { key: "WPMU DEV", date: "2026-12-10", cv: "Javed_Iqbal_CV_53.pdf", reason: "Applied by Javed himself; CV Javed_Iqbal_CV_53.pdf and task sheet submitted." }
   ];
   DEFAULT_APPLIED.forEach(function(d){
     if (!STATE.applied[d.key] && !STATE.rejected[d.key] && !STATE.cleared[d.key]) {
@@ -2352,7 +2353,10 @@
 { key: "Results Direct", date: "2026-12-08", reason: "Closed \u2014 verified 8 Dec 2026: the company's LinkedIn page shows no jobs right now; the posting is gone." },
 { key: "Evolving Web", date: "2026-12-08", reason: "Closed — Workable shows 'This job is not available anymore', verified 8 Dec 2026. Nothing submitted; CV Javed_Iqbal_CV_13.pdf stays saved." },
 { key: "Talent Groups", date: "2026-11-26", reason: "Closed — expired at source, verified 26 Nov 2026 (ZipRecruiter expired, Dice no longer available, not on Talent Groups' own board); the Programming Job Board copy is a stale scrape." },
-{ key: "Tree Ring Digital", date: "2026-12-09", reason: "Skipped by Javed 9 Dec 2026. The apply page (remotejobs.victorytuitions.in) human check loops and never loads the form, in the cloud browser and in Javed's own attempts, so the application could not be submitted." }
+{ key: "Tree Ring Digital", date: "2026-12-09", reason: "Skipped by Javed 9 Dec 2026. The apply page (remotejobs.victorytuitions.in) human check loops and never loads the form, in the cloud browser and in Javed's own attempts, so the application could not be submitted." },
+{ key: "West Virginia University", date: "2026-12-10", reason: "Closed — expired on Indeed, verified 10 Dec 2026 from Javed's own screenshot: the Indeed page says 'This job has expired on Indeed'. Nothing submitted; CV Javed_Iqbal_CV_49.pdf stays saved." },
+{ key: "Indeed (company not named)", date: "2026-12-10", reason: "Closed — expired on Indeed, verified 10 Dec 2026 from Javed's own screenshot: the Indeed page says 'This job has expired on Indeed'. The listing names the company as Milliard Tek LLC, United States, remote, $50-$70 an hour, contract. Nothing submitted; CV Javed_Iqbal_CV_5.pdf stays saved." },
+{ key: "Cannabis Creative Group", date: "2026-12-10", reason: "Closed — expired on SimplyHired, verified 10 Dec 2026 by live-browser check: the page says 'The job you are trying to view has expired' and there is no Apply button, email or form. Nothing submitted; no CV was built." }
 ];
   function rejectedDateFor(d){
     if (d.date) return d.date;

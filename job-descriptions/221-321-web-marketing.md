@@ -8,6 +8,10 @@
 - **Score:** 9/10
 - **Found:** morning sweep 30 Nov 2026
 
+## Application status
+
+- **8 Dec 2026:** application attempted via Jooble — the Jooble listing is GONE ("Page not found", confirmed twice; Jooble searches for the role and the company return other 321 The Agency roles but not this one). Nothing submitted. Alternative route being tried: EDAJOBS mirror of the same role (https://us.edajobs.com/job/us_2026112751773, same description and pay, published 27 Nov 2026, crawled 4 Dec 2026) — application attempted via EDAJOBS 8 Dec 2026, result pending. If EDAJOBS has no working apply route, mark #221 Rejected (closed) unless the employer is found hiring for it elsewhere.
+
 ## Full description (Jooble, verified live 30 Nov 2026, page crawled 30 Nov 00:04 UTC)
 
 Junior WordPress Developer role at 321 Web Marketing, listed on Jooble. Fully remote with Eastern Timezone hours, full-time, at $45,000–$55,000 per year. Posted 27 Nov 2026 (Jooble published date — see the date caveat above).
