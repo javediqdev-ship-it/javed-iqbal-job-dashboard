@@ -15,3 +15,11 @@ By email: the posting's How to Apply asks for the portfolio, a short note on exp
 ## Status — 26 Nov 2026: HELD (on-site clause conflicts with the remote-only rule)
 
 The posting states "occasional in-person meetings or on-site work as needed", and Javed's standing rule is remote only, never onsite. Whether occasional in-person attendance is acceptable is Javed's call — the same open question as #140 Edconic and #18 Aretum, already on the one-time list to ask him. Nothing submitted, no CV built. Stays in New Jobs.
+
+## Status — 10 Dec 2026: APPLIED
+
+- Javed accepted the occasional in-person meetings / on-site work condition (04:18 PKT, tapped "Yes, apply to Biondo").
+- Role re-verified live on the employer's own page 10 Dec 2026 (crawled 9 Dec 23:18 UTC). The on-page form does NOT render: the form area is a blank white card with no fields, no upload, no submit button (checked live by browser, reloaded and waited 15s). Email is the only working route.
+- CV_188 built and QA-passed 10 Dec 2026 (MD5 fc8576b7, 2 pages US Letter, title "WordPress Web Designer"; no Divi/Photoshop/SEO/ADA/AI tools claimed).
+- Application email sent by Muse 10 Dec 2026 04:22 PKT to talent@biondocreative.com, CV_188 attached, subject "WordPress Web Designer — Javed Iqbal" (Gmail 1a25d1dceb25c299). Email stated his acceptance of occasional in-person meetings in Yardley.
+- Dashboard marked Applied 10 Dec 2026 (62 Applied / 125 Rejected / 63 left).

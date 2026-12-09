@@ -105,3 +105,8 @@ No portfolio of mockups. Live URLs only. If a site you built no longer exists, d
 - No pay listed; no posted date listed.
 - Apply by email (no form). The one-paragraph downtime answer must be Javed's own real story — do not invent one.
 - Do NOT claim on the CV: REST APIs, Divi, Webflow, WP Engine, headless WordPress, schema markup (all unconfirmed for Javed).
+
+## Status — 10 Dec 2026: APPLIED
+
+- Application email sent by Muse 10 Dec 2026 04:08 PKT to drishti@pangolinmarketing.com, CV_219 attached (MD5 b871f387), subject "Senior WordPress Developer Application — Javed Iqbal" (Gmail 1a25d1130c58a623). Outage paragraph supplied by Javed himself: USA client website, DNS settings issue, fixed in about 45 minutes; Muse phrased it from his three facts only, nothing invented.
+- Dashboard marked Applied 10 Dec 2026 (59 Applied / 125 Rejected / 66 left at that point).

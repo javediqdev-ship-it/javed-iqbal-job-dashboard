@@ -42,3 +42,8 @@ Send resume and cover letter detailing experience with the required technologies
 ## Why this score
 
 Core web half is squarely Javed's record (WordPress custom themes/plugins, PHP, JavaScript, MySQL, SEO, page speed). Score 7 rather than higher because roughly half the role is Salesforce/HubSpot CRM work, APEX is unconfirmed, and the GTA preference plus unverified US eligibility add uncertainty.
+
+## Status — 10 Dec 2026: APPLIED
+
+- Application email sent by Muse 10 Dec 2026 04:16 PKT to careers@skkynet.com, CV_233 attached (MD5 30476568), subject "Web & CRM Developer" (Gmail 1a25d1818b388330), on Javed's blanket instruction "apply all email jobs yourself". Cover letter claims only the confirmed web half; no Salesforce/HubSpot/APEX claimed.
+- Dashboard marked Applied 10 Dec 2026 (61 Applied / 125 Rejected / 64 left at that point).
