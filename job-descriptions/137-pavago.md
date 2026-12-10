@@ -15,3 +15,12 @@ Two blockers, both verified live on 26 Nov 2026:
 2. **Apply route blocked.** The RemoteFirstJobs Apply button is gated by a Cloudflare Turnstile check that verifies and then loops without navigating from this browser (four successful verifications, no redirect), so the destination was never revealed. Pavago's own route is not a per-role form: it is a candidate-portal account creation (name, email, password, or Google/LinkedIn) with profile vetting afterwards. No account was created and nothing was submitted.
 
 The job stays in New Jobs (not rejected, not applied) until Javed decides whether Pavago is worth pursuing at all given the eligibility and pay picture.
+
+## Status — 11 Dec 2026: APPLIED (via Pavago candidate portal)
+
+- 10 Dec 2026 23:46 PKT: handed over as the next job after fresh triage found no clean ready job left. Pavago was the best remaining candidate (score 8/10). Warnings repeated: eligibility contradiction and offshore pay signal.
+- CV_137 built and QA-passed 10 Dec 2026 (MD5 4020e847e4d6b25d6d55c10c9ccc1c0f, 2 pages, title "Javed Iqbal — WordPress Developer"). No Divi, WPBakery, WP Engine, SiteGround, Kinsta, SEO, CI/CD or Sketch claimed.
+- 11 Dec 2026 01:30-01:40 PKT: Javed created the Pavago portal account, uploaded CV_137, filled the profile (pay 3200 USD/month, roles WordPress Developer, tools WordPress/PHP/Elementor/WooCommerce/MySQL/JavaScript/Git/Figma/cPanel, US Eastern hours Yes, start right away, full time, industries Software/SaaS, Retail & e-commerce, Healthcare & life sciences, Professional services, Marketing & advertising; WhatsApp 512-325-6111, LinkedIn linkedin.com/in/javed-iqbal-dev07, portfolio javed-iqbal-portfolio.vercel.app). Profile live, strength 54, Top 37%.
+- Intro video NOT recorded yet. Intro script given to Javed (about 3 minutes, from confirmed facts only). Photo not uploaded.
+- Dashboard artifact marked Applied 11 Dec 2026 (DEFAULT_APPLIED 69, Rejected 130, New 54, total 253). Live site still stale pending the keep-vs-undo sync decision for the 73-job deletion. Tokens pasted 01:43 PKT not used, not saved.
+- Watch: Pavago may match him to companies and invite him to interviews; the practical task (Figma landing page or demo-site optimization) is part of their process.

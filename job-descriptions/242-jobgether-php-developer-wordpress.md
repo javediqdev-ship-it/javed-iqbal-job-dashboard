@@ -41,6 +41,11 @@ Apply via the Lever form. Jobgether uses an AI-powered matching process to short
 - Part-time at 10 hours per week to start.
 - Pay is not listed ("competitive compensation rates").
 
+## Status — 10 Dec 2026: CLOSED (posting removed) — moved to Rejected
+
+- Lever apply page returns 404 ("The job posting you're looking for might have closed, or it has been removed"), confirmed twice 10 Dec 2026 (text fetch + live browser, reloaded once, same result). The application was never submitted (hCaptcha failed systematically on 5 Dec, including Javed himself twice by takeover).
+- Dashboard move to Rejected (68/127/56) in progress. CV_242 stays saved.
+
 ## Why this score
 
 Clean WordPress/PHP match for Javed's stack — WordPress theme development, PHP, CodeIgniter/Laravel, MySQL and security best practices, with 2+ years required. Fully remote in the United States. Score 7 rather than higher because the employer is unnamed, the role is part-time at 10 hours per week to start, and pay is not listed.

@@ -15,3 +15,9 @@ Rippling ATS single-page form; no sign-in, no CAPTCHA, no fee. Required: CV uplo
 ## Status update — 26 Nov 2026: FILLED IN FULL, BLOCKED AT SUBMIT — SELF-APPLY
 
 The Rippling form was filled completely with `Javed_Iqbal_CV_145.pdf` and the prepared answers, but clicking Apply brought up Cloudflare's "Verify you are human" check, which failed from the cloud browser (one permitted tick, then it reverted). The application was NOT submitted and no confirmation exists. Per the standing decision for Turnstile-blocked applications, #145 is tagged Self-apply: Javed submits it himself. CV status stays "Awaiting Approval".
+
+## Status update — 10 Dec 2026: APPLIED by Javed himself via Rippling ATS
+
+- Confirmation: "You have successfully applied for Junior Web Designer."
+- CV_145 uploaded (file shown as "Javed_Iqbal_CV_145 (1).pdf" — Javed's local duplicate filename). Desired Pay entered USD 45,000 per year (bottom of range; corrected from the saved 41,600). SaaS No, finance/fintech No. Cloudflare human check clicked by Javed himself.
+- Dashboard move to Applied (68/126/57) in progress.
