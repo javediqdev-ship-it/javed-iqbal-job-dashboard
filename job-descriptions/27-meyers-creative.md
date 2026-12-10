@@ -47,3 +47,9 @@ Send a resume plus links to 3–5 live websites he has worked on, with a brief d
 ## Unconfirmed skills for this job — ask Javed before claiming any of these on a CV
 
 Pantheon (or which comparable managed hosting with Git workflows), cookie-consent tools (OneTrust / Cookiebot / CookieYes / Termly), GA4 and Google Tag Manager setup, Figma / Adobe XD handoff work, ADA / WCAG accessibility standards work, SASS, HubSpot / CRM integrations, multilingual / translation plugins, headless CMS.
+
+## Status — 11 Dec 2026: REJECTED (closed)
+
+- Handed over to Javed as the next job 11 Dec 2026 01:52 PKT with CV_27 (QA-passed 8 Dec 2026, MD5 de64caad21bb1768f80dade1806fb554).
+- Javed opened the LinkedIn posting the same night: it shows "No longer accepting applications", posted 1 month ago, over 100 applicants. Cannot apply.
+- Marked Rejected in the dashboard artifact 11 Dec 2026 (moved from DEFAULT_SELF_APPLY to DEFAULT_REJECTED; artifact 253 total, 69 Applied entries, 131 Rejected, 54 New). Live sync pending with the KEEP reconciliation.
