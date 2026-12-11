@@ -37,3 +37,7 @@ Preferred qualifications: demonstrated experience developing and managing websit
 ## Match to Javed
 
 WordPress-primary implementation role matching 11 years of WordPress experience, including blocks, templates, and page-building tools. Fully remote, clear pay and posted date, immediate December 2026 start. The work is implementation and content work using vendor templates and blocks rather than custom development, and the contract is short (about 3 months at ~25 hrs/week) — hence 7/10, not higher.
+
+## Outcome
+
+- EXPIRED on Indeed 11 Dec 2026 (Javed's screenshot: "This job has expired on Indeed"). No direct apply route found on the college's careers page or elsewhere in a web search the same evening. Moved to Rejected 11 Dec 2026. CV_256 stays saved.
