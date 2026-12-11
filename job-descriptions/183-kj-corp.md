@@ -12,3 +12,7 @@ Develop, customize and maintain WordPress websites and plugins; clean, documente
 ## Status — 26 Nov 2026: HELD (ZipRecruiter account wall)
 
 The only apply route is ZipRecruiter's Quick Apply, which requires creating a ZipRecruiter account or signing in before any part of the form can be seen; no account was created and nothing was submitted. Same decision shape as #29: Javed signs in to ZipRecruiter once in the browser and the application is completed for him, or Javed applies himself (Self-apply). No CV built yet. Stays in New Jobs.
+
+## Outcome
+
+- APPLIED 11 Dec 2026 via ZipRecruiter Quick Apply by Javed himself (CV_183 uploaded, location Bedford, TX 76022; posting shows the "Applied" badge). Low-quality-poster caution stands: do not pay anything or share bank details if contacted. Moved to Applied.
