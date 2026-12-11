@@ -11,3 +11,7 @@
 ## Update — 26 Nov 2026: Hirevire route is a video interview; SELF-APPLY
 
 The Hirevire first screen (name, email, mobile) was completed on 26 Nov 2026; Hirevire then emailed the application link to javediqdev@gmail.com. The email from the 5centsCDN Talent Team states plainly that it is "a brief video interview" for the PHP Developer position. Video answers can only be recorded by Javed himself, so #113 is marked Self-apply on the dashboard. The prepared answers in `cv/tailored/javed-iqbal-cv-5centscdn/application-texts.md` are written so he can speak from them; the tailored CV (Javed_Iqbal_CV_113.pdf) is on the dashboard CVs page if the flow asks for an upload. Nothing was submitted by Muse through Hirevire.
+
+## Outcome
+
+- REJECTED by Javed 11 Dec 2026: he declined the HireVire video interview because it requires turning on his camera and microphone. The complete pack (10 prepared answers + CV_113) was handed over the same evening and the HireVire page was verified live before he declined. Moved to Rejected.
