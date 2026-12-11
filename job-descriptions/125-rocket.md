@@ -41,3 +41,7 @@ First point of contact for customers with website issues. Provide customer suppo
 ## Why this score
 
 Support role matching 11 years of WordPress troubleshooting, migrations, DNS, cPanel/WHM, Cloudflare, performance work and client communication, fully remote in the USA. Score 6 rather than higher because several named requirements (SSH/WP-CLI, Redis, NGINX, WAF, CDN, named Live Chat/helpdesk tools) are unconfirmed, the role is support rather than development, and pay is not listed.
+
+## Outcome
+
+- APPLIED 11 Dec 2026 via Workable by Javed himself (form autofilled from CV_125, cover letter added, thank-you page confirmed submission; copy emailed to javediqdev@gmail.com). Moved to Applied.
