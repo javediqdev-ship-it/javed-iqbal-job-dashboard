@@ -31,3 +31,7 @@ Lead the development and evolution of WordPress-based learning and community pla
 - CV_255 built and QA-passed 10 Dec 2026 17:49 PKT (MD5 ef9057a24f3cbf426d14dda82ed8c9b9, 2 pages US Letter, title "Javed Iqbal — Senior WordPress Developer"). Sent to Javed for the CareerZen application.
 - Javed creating a CareerZen account 10 Dec 2026 17:49 PKT (First Name Javed, Last Name Iqbal, username javediqdev suggested; City/District Bedford, Texas; most recent job title WordPress Development Manager, company Rising Revenue Solutions).
 - Dashboard row add as job #255 requested 10 Dec 2026 17:50 PKT (expected counts once verified: 69/129/55 out of 253).
+
+## Outcome
+
+- REJECTED at Javed's direction 11 Dec 2026. He signed in to CareerZen with Google, the apply flow landed on a SimplyHired "This job posting is temporarily unavailable" page, and he directed the rejection. The CareerZen preview page was checked the same evening and was still live with the full ACUE description; he confirmed the rejection anyway. Moved to Rejected. CV_255 stays saved.
