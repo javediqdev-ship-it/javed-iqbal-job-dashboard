@@ -2097,6 +2097,7 @@
     { name: "Theme & Plugin Development", desc: "Building themes and plugins", icon: '<path d="M12 2 2 7l10 5 10-5-10-5ZM2 17l10 5 10-5M2 12l10 5 10-5"/>' },
     { name: "Support & Maintenance", desc: "Care plans, fixes, updates", icon: '<path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7Z"/>' },
     { name: "PHP Developer", desc: "Backend PHP roles", icon: '<rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.01M6 17.5h.01"/>' },
+    { name: "Customer Support", desc: "Support, help desk, call center", icon: '<path d="M4 13a8 8 0 0 1 16 0"/><path d="M3 16a2 2 0 0 1 2-2h1v6H5a2 2 0 0 1-2-2v-2Z"/><path d="M21 16a2 2 0 0 0-2-2h-1v6h1a2 2 0 0 0 2-2v-2Z"/>' },
     { name: "Web Developer", desc: "General web developer roles", icon: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>' }
   ];
 
@@ -2615,9 +2616,18 @@
     }).join("");
     var sel = $("#jobCategory");
     if (sel.options.length === 1) {
-      CATEGORIES.forEach(function(c){
+      var catCounts = {};
+      DATA.jobs.filter(function(j){ return !isRejected(j); }).forEach(function(j){
+        var cn = j.category || "Other";
+        catCounts[cn] = (catCounts[cn] || 0) + 1;
+      });
+      var catNames = CATEGORIES.map(function(c){ return c.name; });
+      Object.keys(catCounts).sort().forEach(function(cn){ if (catNames.indexOf(cn) === -1) catNames.push(cn); });
+      sel.options[0].textContent = "All categories (" + DATA.jobs.filter(function(j){ return !isRejected(j); }).length + ")";
+      catNames.forEach(function(cn){
         var o = document.createElement("option");
-        o.textContent = c.name;
+        o.value = cn;
+        o.textContent = cn + " (" + (catCounts[cn] || 0) + ")";
         sel.appendChild(o);
       });
     }
