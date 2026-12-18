@@ -1181,6 +1181,9 @@
   */
   var DATA = {
     jobs: [
+    {"title": "Support Specialist - Tier 1", "company": "PerfectServe", "category": "Customer Support", "score": 7, "posted": "2026-12-15", "found": "2026-12-18", "location": "Remote US", "type": "Full-Time", "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293522004", "pay": "$19/hour"},
+    {"title": "Customer Support Specialist", "company": "ResMed/Brightree", "category": "Customer Support", "score": 7, "posted": "2026-12-03", "found": "2026-12-18", "location": "Remote US", "type": "Full-Time", "url": "https://resmed.wd3.myworkdayjobs.com/en-US/Brightree_External_Careers/job/Customer-Support-Specialist_JR_055670", "pay": "$19.57-$30.64/hour"},
+    {"title": "Member Experience Representative, Messaging", "company": "Mochi Health", "category": "Customer Support", "score": 6, "posted": "2026-12-08", "found": "2026-12-18", "location": "Remote Texas", "type": "Part-Time", "url": "https://job-boards.greenhouse.io/mochihealth/jobs/5504578008", "pay": "$14-$28/hour"},
     {"title": "Customer Support Team Member", "company": "Cardless", "category": "Customer Support", "score": 7, "posted": "2026-12-02", "found": "2026-12-16", "location": "Remote US", "type": "Full-Time", "url": "https://jobs.ashbyhq.com/cardless/a7c69186-ee82-4deb-ba58-b6726acf0e0d", "pay": "$28/hour"},
     {"title": "Customer Service Rep I", "company": "Cambium Learning", "category": "Customer Support", "score": 7, "posted": "2026-12-09", "found": "2026-12-16", "location": "Remote US", "type": "Full-Time", "url": "https://cambiumlearning.wd1.myworkdayjobs.com/en-US/camb/job/Customer-Service-Rep-I_REQ-4730"},
     {"title": "Member Support Specialist II", "company": "Guild", "category": "Customer Support", "score": 8, "posted": "2026-12-14", "found": "2026-12-17", "location": "Remote US", "type": "Full-Time", "url": "https://jobspresso.co/job/member-support-specialist-ii-guild/", "pay": "$31.20/hour"},
@@ -2173,11 +2176,15 @@
   function saveState(){ try { localStorage.setItem("ji_job_state", JSON.stringify(STATE)); } catch(e){} }
 
   try{ if(!localStorage.getItem("ji_sync_2026_12_17_repo")){ ["Cardless","Modern Health","Wealthbox","Nooks","COMPLY","Sportradar","Henry Schein One","Infotech","CorVel","Seagull Software","Group O"].forEach(function(k){delete STATE.rejected[k];delete STATE.cleared[k];STATE.applied[k]={date:"2026-12-17"};}); ["PrizePicks","Guild","Vitality Group International","Zocdoc","SimplyInsured","Arbor","Vero Networks","National Jewish Health"].forEach(function(k){delete STATE.applied[k];delete STATE.cleared[k];STATE.rejected[k]={date:"2026-12-17",note:"Rejected/closed"};}); localStorage.setItem("ji_sync_2026_12_17_repo","1"); saveState(); } }catch(e){}
+  try{ if(!localStorage.getItem("ji_sync_2026_12_18_repo")){ ["Cambium Learning","Compass Experience Labs","PerfectServe"].forEach(function(k){delete STATE.rejected[k];delete STATE.cleared[k];STATE.applied[k]={date:"2026-12-18"};}); ["ResMed/Brightree"].forEach(function(k){delete STATE.applied[k];delete STATE.cleared[k];STATE.rejected[k]={date:"2026-12-18",note:"Rejected/closed"};}); delete STATE.applied["Mochi Health"]; delete STATE.rejected["Mochi Health"]; delete STATE.cleared["Mochi Health"]; localStorage.setItem("ji_sync_2026_12_18_repo","1"); saveState(); } }catch(e){}
   /* Built-in default applications, all sent 26 Nov 2026. Merged UNDER the
      saved browser state above: a job the user already marked Applied or
      Rejected themselves, or deliberately un-marked (STATE.cleared), always
      keeps the user's own record and is never overridden by these defaults. */
   var DEFAULT_APPLIED = [
+    {"key":"Cambium Learning","date":"2026-12-18","reason":"Applied 2026-12-18, application submitted."},
+    {"key":"Compass Experience Labs","date":"2026-12-18","reason":"Applied 2026-12-18, thank you for applying."},
+    {"key":"PerfectServe","date":"2026-12-18","reason":"Applied 2026-12-18 confirmation received."},
     {"key":"Cardless","date":"2026-12-16","reason":"Applied 2026-12-16 confirmation received."},
     {"key":"Modern Health","date":"2026-12-16","reason":"Applied 2026-12-16 confirmation received."},
     {"key":"Wealthbox","date":"2026-12-17","reason":"Applied 2026-12-17 confirmation received."},
@@ -2331,6 +2338,7 @@
      below). Merged UNDER the saved browser state the same way as
      DEFAULT_APPLIED: Javed's own marks always win. */
   var DEFAULT_REJECTED = [
+    {"key":"ResMed/Brightree","date":"2026-12-18","reason":"Rejected/closed 18 Dec 2026: posting no longer exists."},
     {"key":"PrizePicks","date":"2026-12-17","reason":"Rejected/closed 17 Dec 2026."},
     {"key":"Guild","date":"2026-12-17","reason":"Rejected/closed 17 Dec 2026."},
     {"key":"Vitality Group International","date":"2026-12-17","reason":"Rejected/closed 17 Dec 2026."},
