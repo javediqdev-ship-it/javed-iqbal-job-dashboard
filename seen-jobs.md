@@ -2016,3 +2016,40 @@ Group reports: sweep-2026-12-18-1700-group-A.md through -F.md. Gmail checked: Mo
 - #62 WPMU DEV (Sales Support) REJECTED: Incsub rejection email 18 Dec 2026, not moving forward. Dashboard moved Applied -> Rejected 19 Dec sync.
 - #286 Disabled Veteran Solutions dashboard title corrected to Customer Advocate Full Time Remote, correct role https://disabledveteransolutions.isolvedhire.com/jobs/1915397 (not Hollywood FL 1915489). Still New, blocked on isolvedhire sign-in.
 - Skipped by Javed 19 Dec 2026 (videos/assessments): #299 Negativ Design intro video, #270 Louder Agency intro recording, #344 Working Solutions assessment/video/PC scan. Do not keep asking; not Applied, not Rejected.
+
+## Morning sweep 20 Dec 2026
+- #355 True Link Financial — Customer Support Specialist II, $22-$25/hr, remote US incl TX, posted 18 Dec 2026, https://jobs.ashbyhq.com/truelinkfinancial/7fca8ddc-242d-437f-bbf2-270260d9bfac — NEW/blocked, NOT submitted (pending facts from Javed). CV_355.
+- #356 Qwoted — Customer Support Specialist, $50,000-$60,000/yr, remote US, posted 16 Dec 2026, https://jobs.lever.co/qwoted/bd1ce2a1-2946-4495-827a-53b6cd398241 — NEW/blocked, NOT submitted (pending facts). CV_356. Intercom is main tool, never claim.
+- #357 CloudBolt Software — Senior Web Developer & Technical SEO Lead, $150,000-$180,000, APPLIED 19 Dec 2026 via Paylocity, confirmation + email. CV_357. Gate breach noted in QA log.
+- #321 Affirm REJECTED 19 Dec 2026 (role filled). Modern Health Provider Experience Associate REJECTED 19 Dec 2026 email 21:30 PKT. No interview in either inbox 20 Dec morning.
+- #358 EverCommerce EverHealth Technical Support Specialist $20-$24/hr posted 3 Dec — CLOSED before applying: Workday page does not exist 20 Dec, 0 jobs for R-106701. CV_358 built, not submitted.
+- #359 Imagine Learning Customer Experience Specialist $17.52-$18.50/hr — CLOSED: Built In removed 16 Dec 2026, absent from employer careers/Jobvite 20 Dec. CV_359 built, not submitted.
+- Jordan Technology WordPress Support Specialist $32,500-$42,500 remote US — NOT applied: required native English + WordPress Multisite (never-claim) hard knockouts. Harris Computer Junior Support $20-$24 — held, Texas eligibility unconfirmed (Alabama/Georgia tags). AIHC Website Management Technician lead dropped: employer role is onsite Medina OH, remote not available.
+- Blocked retries 20 Dec: Chenega #334 iCIMS 504, Turn5 #342 iCIMS 504, TalkNMore #338 form temporarily unavailable. Nothing submitted.
+- Follow-ups due 20 Dec: none with direct email route found (form-only noted no direct contact).
+
+## Morning sweep 21 Dec 2026
+- #362 Customer Experience Specialist — Rythm Health — Customer Support — Remote US, full-time, pay Not listed, posted 17 Dec 2026, score 7/10 — https://jobs.workable.com/view/drR7uMGF6Xc8EY95cho59Q/remote-customer-experience-specialist-in-united-states-at-rythm-health — employer Workable verified live 21 Dec. 1+ yr support, SMS/chat/email; Intercom/Zendesk/Gorgias + healthcare only a plus, never claim tools. CV_362.
+- #363 Support Specialist (Partner Support) — Rula — Customer Support — Remote US excl Hawaii, full-time, $30.29-$34.72/hr, posted 23 Nov 2026, score 7/10 — https://jobs.ashbyhq.com/rula/fd0dcca0-3a11-4152-b8ca-e1774b47276c — employer Ashby verified live 21 Dec. 2+ yrs support/escalation required; Zendesk/Salesforce/medical billing preferred only, never claim. Held pending apply decision (older posting, queue depth).
+- #338 TalkNMore WordPress Support Technician — site back UP 21 Dec, posting renders fully, remote Mon-Fri 9-5 EST, worldwide applicants. Retry applying 21 Dec with fresh CV_338. Correct location Bedford, TX, USA.
+- Rocket/Quicken Loans Support Specialist $22.80-$43.89/hr, fresh 19 Dec, open until 31 Dec — HELD: employer Workday route unverified, quiet workspace fact pending. Cable One Business Care Specialist — HELD: Workday account + sales component + screening. Responsive Education Solutions Web Developer DROPPED onsite Lewisville TX. Group O Benefit Representative REJECTED email 21 Dec 00:47 PKT. No interview in either inbox.
+- Follow-ups due 21 Dec: day-14 Wing Assistant #101 (Lever form-only) + Sryde #244 (Zoho form-only), no direct email route — none sent. No day-7 due (no applications 14 Dec).
+
+## Approved 21 Dec 2026
+- #364 Web Developer & UI/UX Designer — Shriji Construction Inc — WordPress/Design — Remote US, part-time contract, $3,000-$6,000/month, posted 22 Nov 2026, freshness exception approved by Javed 21 Dec — https://www.remoteitdevjobs.com/jobs/web-developer-and-ui-ux-designer-shriji-construction-e9aebff2/ — apply route: Indeed Apply now or employer email info@hanumanchicago.org per posting. Clover preferred only, never claim; SEO familiarity only, never claim SEO specialism. CV_364 building, NOT submitted yet.
+
+## Evening sweep 21 Dec 2026 (in progress)
+- #360 Support Associate — Supabase — Customer Support — Fully remote AMER/global, full-time Mon-Fri, pay Not listed, posted 19 Dec 2026, score 7/10 — https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902 — verified live 21 Dec evening; no confirmation in either Gmail inbox (checked 21 Dec), CV_360 built 20 Dec. Applying 21 Dec evening; never claim Zendesk/Salesforce/HubSpot/Postgres/Linux CLI.
+- #361 Client Experience Visual Designer/AR — FMG — Design/Support — Fully remote entry-level, $45,000-$50,000/yr, published 15 Dec 2026, score 7/10 — https://fmgsuite.applytojob.com/apply/S9igsgNEwp/Client-Experience-Visual-DesignerAR-Remote — verified live 21 Dec evening; no confirmation in either Gmail inbox, CV_361 built 20 Dec. Applying 21 Dec evening; WPBakery not claimed (Elementor/Divi comparable), salary answer $45,000 bottom of range.
+- #355 True Link APPLIED confirmed 21 Dec (Ashby success + email 15:22 PKT). #356 Qwoted APPLIED confirmed 21 Dec (Lever + email 15:22 PKT). No interview mail either inbox 21 Dec evening; only alerts + Group O rejection already recorded.
+- #365 Support Specialist, Rocket — Rocket (Quicken Loans) — Customer Support — Remote US, full-time, $22.80-$43.89/hr, posted 18 Dec 2026, open until 31 Dec, score 7/10 — https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Remote---California/Support-Specialist--Rocket_R-085647-1 — employer Workday route found 21 Dec evening; location tag Remote-California, confirm Texas in form before submit; Intercom/Zendesk learning-only wording, never claim; Spanish nice-to-have only. CV_365 built/QA-checked 21 Dec evening, NOT submitted yet. Salary answer $22.80/hr.
+
+## QA correction 21 Dec 2026 21:00 PKT
+- #360 Supabase APPLIED confirmed 21 Dec (confirmation email 17:02 PKT "Thanks for applying to Supabase") — supersedes "applying / no confirmation" line above; do not duplicate.
+- #361 FMG, #338 TalkNMore, #362 Rythm: no confirmation in either inbox at 20:56 PKT 21 Dec — status unknown, not Applied; verify before any retry.
+- #365 Rocket: CV_365 built, not submitted; confirm Texas in Workday form before submit.
+
+## Morning sweep 22 Dec 2026
+- #366 Works Support Contractor — Trusted, Inc. (Trusted Health) — Customer Support — Remote US, hourly contractor up to 35-40h/wk, rate Not listed, posted 7 Dec 2026, score 7/10 — https://jobs.ashbyhq.com/trustedhealth/10879082-b406-4d58-9d96-027fa4cc95be — healthcare staffing support; Front/Zendesk/Intercom plus only, never claim; evenings/weekends OK. CV_366 building, applying 22 Dec.
+- #367 Seasonal Customer Success Representative — Storage Scholars — Customer Support — Remote, Texas eligible, $18/hr + bonus, part-time seasonal up to 30h/wk (1 Feb-1 Sep 2027), posted 14 Dec 2026, score 7/10 — https://storage-scholars.breezy.hr/p/5ac1acc6df5c-seasonal-customer-success-representative-part-time-up-to-30-hours-week — phone/email/text; sales/upgrades component flagged, no sales experience claimed. CV_367 building, applying 22 Dec.
+- WhatConverts WordPress Plugin Developer REJECTED (email 22 Dec 03:56 PKT, role filled). No interview mail either inbox 22 Dec morning; no FMG/TalkNMore/Rythm confirmation.
